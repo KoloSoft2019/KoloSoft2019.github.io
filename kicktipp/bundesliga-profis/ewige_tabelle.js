@@ -13,67 +13,67 @@ dth=\"40px\">9</th><th width=\"40px\">10</th><th width=\"55px\">wert</th><t\
 h width=\"50px\">getippt</th><th width=\"50px\">Siege</th><th width=\"75px\
 \">Einsätze</th><th class=\"pad_r\"></th></tr><tr class=\"even\" nick=\"Kol\
 oSoft\"><td class=\"pad_l\">1.</td><td class=\"l\">KoloSoft</td><td class=\
-\"fett\">17922</td><td class=\"c\">13.39</td><td>4096</td><td><span>2087</s\
-pan></td><td>50.95%</td><td>1235</td><td>478</td><td><span>374</span></td><\
-td>8.5874</td><td>-</td><td><span>21<zaehler>1</zaehler>/<nenner>3</nenner>\
+\"fett\">17938</td><td class=\"c\">13.40</td><td>4101</td><td><span>2089</s\
+pan></td><td>50.94%</td><td>1237</td><td>478</td><td><span>374</span></td><\
+td>8.5869</td><td>-</td><td><span>21<zaehler>1</zaehler>/<nenner>3</nenner>\
 </span></td><td class=\"pad_r r fett o_avg\">265.17 €</td><td></td></tr><tr\
  class=\"odd\" nick=\"Roterstern\"><td class=\"pad_l\">2.</td><td class=\"l\
-\">Roterstern</td><td class=\"fett\">17906</td><td class=\"c\">13.39</td><t\
-d>4096</td><td><span class=\"max_wert\">2104</span></td><td>51.37%</td><td>\
-1352</td><td>430</td><td><span>322</span></td><td>8.5105</td><td>-</td><td>\
+\">Roterstern</td><td class=\"fett\">17923</td><td class=\"c\">13.40</td><t\
+d>4101</td><td><span class=\"max_wert\">2106</span></td><td>51.35%</td><td>\
+1353</td><td>431</td><td><span>322</span></td><td>8.5104</td><td>-</td><td>\
 <span>25</span></td><td class=\"pad_r r fett o_avg\">218.50 €</td><td></td>\
 </tr><tr class=\"even\" nick=\"FC_Lukasball\"><td class=\"pad_l\">3.</td><t\
-d class=\"l\">FC_Lukasball</td><td class=\"fett\">17609</td><td class=\"c\"\
->13.39</td><td>4096</td><td><span>2054</span></td><td>50.15%</td><td>1252</\
-td><td>427</td><td><span>375</span></td><td>8.5730</td><td>2</td><td><span>\
+d class=\"l\">FC_Lukasball</td><td class=\"fett\">17626</td><td class=\"c\"\
+>13.40</td><td>4101</td><td><span>2056</span></td><td>50.13%</td><td>1253</\
+td><td>428</td><td><span>375</span></td><td>8.5730</td><td>2</td><td><span>\
 19<zaehler>1</zaehler>/<nenner>4</nenner></span></td><td class=\"pad_r r fe\
 tt o_avg\">137.25 €</td><td></td></tr><tr class=\"odd\" nick=\"Guenter\"><t\
 d class=\"pad_l\">4.</td><td class=\"l\">Guenter</td><td class=\"fett\">173\
-46</td><td class=\"c\">13.39</td><td>4096</td><td><span>2023</span></td><td\
->49.39%</td><td>1212</td><td>460</td><td><span>351</span></td><td>8.5744</t\
+63</td><td class=\"c\">13.40</td><td>4101</td><td><span>2025</span></td><td\
+>49.38%</td><td>1213</td><td>461</td><td><span>351</span></td><td>8.5743</t\
 d><td>19</td><td><span>16</span></td><td class=\"pad_r r fett o_avg\">16.00\
  €</td><td></td></tr><tr class=\"even\" nick=\"Isabell\"><td class=\"pad_l\
-\">5.</td><td class=\"l\">Isabell</td><td class=\"fett\">17340</td><td clas\
-s=\"c\">13.39</td><td>4096</td><td><span>2013</span></td><td>49.15%</td><td\
->1179</td><td>432</td><td><span class=\"max_wert\">402</span></td><td>8.614\
-0</td><td>1</td><td><span>25<zaehler>1</zaehler>/<nenner>3</nenner></span><\
+\">5.</td><td class=\"l\">Isabell</td><td class=\"fett\">17356</td><td clas\
+s=\"c\">13.40</td><td>4101</td><td><span>2015</span></td><td>49.13%</td><td\
+>1181</td><td>432</td><td><span class=\"max_wert\">402</span></td><td>8.613\
+4</td><td>1</td><td><span>25<zaehler>1</zaehler>/<nenner>3</nenner></span><\
 /td><td class=\"pad_r r fett o_avg\">32.67 €</td><td></td></tr><tr class=\"\
 odd\" nick=\"Feintracht\"><td class=\"pad_l\">6.</td><td class=\"l\">Feintr\
-acht</td><td class=\"fett\">17056</td><td class=\"c\">13.39</td><td>4096</t\
-d><td><span>1985</span></td><td>48.46%</td><td>1172</td><td>450</td><td><sp\
-an>363</span></td><td>8.5924</td><td>2</td><td><span>17<zaehler>5</zaehler>\
+acht</td><td class=\"fett\">17082</td><td class=\"c\">13.40</td><td>4101</t\
+d><td><span>1988</span></td><td>48.48%</td><td>1173</td><td>452</td><td><sp\
+an>363</span></td><td>8.5926</td><td>2</td><td><span>17<zaehler>5</zaehler>\
 /<nenner>6</nenner></span></td><td class=\"pad_r r fett u_avg\">-131.08 €</\
 td><td></td></tr><tr class=\"even\" nick=\"Mandzukic9\"><td class=\"pad_l\"\
->7.</td><td class=\"l\">Mandzukic9</td><td class=\"fett\">16897</td><td cla\
-ss=\"c\">13.39</td><td>4096</td><td><span>1963</span></td><td>47.92%</td><t\
-d>1141</td><td>451</td><td><span>371</span></td><td>8.6077</td><td>56</td><\
+>7.</td><td class=\"l\">Mandzukic9</td><td class=\"fett\">16906</td><td cla\
+ss=\"c\">13.40</td><td>4101</td><td><span>1964</span></td><td>47.89%</td><t\
+d>1141</td><td>452</td><td><span>371</span></td><td>8.6079</td><td>56</td><\
 td><span>26<zaehler>1</zaehler>/<nenner>6</nenner></span></td><td class=\"p\
 ad_r r fett u_avg\">-55.67 €</td><td></td></tr><tr class=\"odd\" nick=\"Chi\
 clanero\"><td class=\"pad_l\">8.</td><td class=\"l\">Chiclanero*</td><td cl\
-ass=\"fett\">16750</td><td class=\"c\">13.39</td><td>4096</td><td><span>195\
-0</span></td><td>47.61%</td><td>1144</td><td>462</td><td><span>344</span></\
-td><td>8.5897</td><td>16</td><td><span class=\"max_wert\">39<zaehler>3</zae\
+ass=\"fett\">16775</td><td class=\"c\">13.40</td><td>4101</td><td><span>195\
+3</span></td><td>47.62%</td><td>1146</td><td>463</td><td><span>344</span></\
+td><td>8.5893</td><td>16</td><td><span class=\"max_wert\">39<zaehler>3</zae\
 hler>/<nenner>4</nenner></span></td><td class=\"pad_r r fett u_avg\">-117.7\
 4 €</td><td></td></tr><tr class=\"even\" nick=\"Karsten\"><td class=\"pad_l\
-\">9.</td><td class=\"l\">Karsten</td><td class=\"fett\">16530</td><td clas\
-s=\"c\">13.39</td><td>4096</td><td><span>1928</span></td><td>47.07%</td><td\
->1157</td><td>436</td><td><span>335</span></td><td>8.5737</td><td>-</td><td\
+\">9.</td><td class=\"l\">Karsten</td><td class=\"fett\">16556</td><td clas\
+s=\"c\">13.40</td><td>4101</td><td><span>1931</span></td><td>47.09%</td><td\
+>1158</td><td>438</td><td><span>335</span></td><td>8.5738</td><td>-</td><td\
 ><span>22<zaehler>1</zaehler>/<nenner>3</nenner></span></td><td class=\"pad\
 _r r fett u_avg\">-174.83 €</td><td></td></tr><tr class=\"odd\" nick=\"Dark\
 flar\"><td class=\"pad_l\">10.</td><td class=\"l\">Darkflar</td><td class=\
-\"fett\">15493</td><td class=\"c\">12.39</td><td>3790</td><td><span>1810</s\
-pan></td><td>47.76%</td><td>1095</td><td>417</td><td><span>298</span></td><\
-td>8.5597</td><td>116</td><td><span>24<zaehler>1</zaehler>/<nenner>2</nenne\
+\"fett\">15518</td><td class=\"c\">12.40</td><td>3795</td><td><span>1813</s\
+pan></td><td>47.77%</td><td>1097</td><td>418</td><td><span>298</span></td><\
+td>8.5593</td><td>116</td><td><span>24<zaehler>1</zaehler>/<nenner>2</nenne\
 r></span></td><td class=\"pad_r r fett u_avg\">-65.50 €</td><td></td></tr><\
 tr class=\"even\" nick=\"Striker\"><td class=\"pad_l\">11.</td><td class=\"\
-l\">Striker</td><td class=\"fett\">13558</td><td class=\"c\">10.39</td><td>\
-3178</td><td><span>1575</span></td><td>49.56%</td><td>911</td><td>370</td><\
-td><span>294</span></td><td>8.6083</td><td>-</td><td><span>24<zaehler>3</za\
+l\">Striker</td><td class=\"fett\">13584</td><td class=\"c\">10.40</td><td>\
+3183</td><td><span>1578</span></td><td>49.58%</td><td>912</td><td>372</td><\
+td><span>294</span></td><td>8.6084</td><td>-</td><td><span>24<zaehler>3</za\
 ehler>/<nenner>4</nenner></span></td><td class=\"pad_r r fett u_avg\">-10.5\
 0 €</td><td></td></tr><tr class=\"odd\" nick=\"Palacos\"><td class=\"pad_l\
-\">12.</td><td class=\"l\">Palacos</td><td class=\"fett\">12921</td><td cla\
-ss=\"c\">10.39</td><td>3178</td><td><span>1499</span></td><td>47.17%</td><t\
-d>857</td><td>355</td><td><span>287</span></td><td>8.6197</td><td>29</td><t\
+\">12.</td><td class=\"l\">Palacos</td><td class=\"fett\">12955</td><td cla\
+ss=\"c\">10.40</td><td>3183</td><td><span>1503</span></td><td>47.22%</td><t\
+d>859</td><td>357</td><td><span>287</span></td><td>8.6194</td><td>29</td><t\
 d><span>21<zaehler>1</zaehler>/<nenner>6</nenner></span></td><td class=\"pa\
 d_r r fett u_avg\">-28.41 €</td><td></td></tr><tr class=\"even\" nick=\"Ren\
 e\"><td class=\"pad_l\">13.</td><td class=\"l inaktiv\">Rene</td><td class=\
@@ -88,24 +88,24 @@ e\"><td class=\"pad_l\">13.</td><td class=\"l inaktiv\">Rene</td><td class=\
 7</zaehler>/<nenner>12</nenner></span></td><td class=\"pad_r r fett o_avg\"\
 >101.42 €</td><td></td></tr><tr class=\"even\" nick=\"KaiserFranz\"><td cla\
 ss=\"pad_l\">15.</td><td class=\"l\">KaiserFranz</td><td class=\"fett\">114\
-43</td><td class=\"c\">9.39</td><td>2872</td><td><span>1326</span></td><td>\
-46.17%</td><td>715</td><td>387</td><td><span>224</span></td><td>8.6297</td>\
+70</td><td class=\"c\">9.40</td><td>2877</td><td><span>1329</span></td><td>\
+46.19%</td><td>716</td><td>388</td><td><span>225</span></td><td>8.6305</td>\
 <td>1</td><td><span>30<zaehler>1</zaehler>/<nenner>6</nenner></span></td><t\
 d class=\"pad_r r fett u_avg\">-66.66 €</td><td></td></tr><tr class=\"odd\"\
  nick=\"Sniper\"><td class=\"pad_l\">16.</td><td class=\"l\">Sniper</td><td\
- class=\"fett\">10295</td><td class=\"c\">8.39</td><td>2566</td><td><span>1\
-197</span></td><td>46.65%</td><td>680</td><td>315</td><td><span>202</span><\
-/td><td>8.6007</td><td>2</td><td><span>21<zaehler>5</zaehler>/<nenner>6</ne\
+ class=\"fett\">10321</td><td class=\"c\">8.40</td><td>2571</td><td><span>1\
+200</span></td><td>46.67%</td><td>681</td><td>317</td><td><span>202</span><\
+/td><td>8.6008</td><td>2</td><td><span>21<zaehler>5</zaehler>/<nenner>6</ne\
 nner></span></td><td class=\"pad_r r fett u_avg\">-90.33 €</td><td></td></t\
 r><tr class=\"even\" nick=\"Notbremse\"><td class=\"pad_l\">17.</td><td cla\
-ss=\"l\">Notbremse</td><td class=\"fett\">9848</td><td class=\"c\">7.39</td\
-><td>2260</td><td><span>1152</span></td><td>50.97%</td><td>700</td><td>272<\
-/td><td><span>180</span></td><td>8.5486</td><td>-</td><td><span>7<zaehler>1\
+ss=\"l\">Notbremse</td><td class=\"fett\">9872</td><td class=\"c\">7.40</td\
+><td>2265</td><td><span>1155</span></td><td>50.99%</td><td>703</td><td>272<\
+/td><td><span>180</span></td><td>8.5472</td><td>-</td><td><span>7<zaehler>1\
 </zaehler>/<nenner>2</nenner></span></td><td class=\"pad_r r fett o_avg\">5\
 1.00 €</td><td></td></tr><tr class=\"odd\" nick=\"Chancentod\"><td class=\"\
-pad_l\">18.</td><td class=\"l\">Chancentod</td><td class=\"fett\">9579</td>\
-<td class=\"c\">7.39</td><td>2260</td><td><span>1113</span></td><td>49.25%<\
-/td><td>631</td><td>289</td><td><span>193</span></td><td>8.6065</td><td>1</\
+pad_l\">18.</td><td class=\"l\">Chancentod</td><td class=\"fett\">9605</td>\
+<td class=\"c\">7.40</td><td>2265</td><td><span>1116</span></td><td>49.27%<\
+/td><td>632</td><td>291</td><td><span>193</span></td><td>8.6066</td><td>1</\
 td><td><span>16</span></td><td class=\"pad_r r fett u_avg\">-40.25 €</td><t\
 d></td></tr><tr class=\"even\" nick=\"michael_grube\"><td class=\"pad_l\">1\
 9.</td><td class=\"l inaktiv\">michael_grube</td><td class=\"fett\">7661</t\
@@ -124,14 +124,14 @@ class=\"even\" nick=\"DerLupfer\"><td class=\"pad_l\">21.</td><td class=\"l\
 d><td><span>91</span></td><td>8.5815</td><td>41</td><td><span>9<zaehler>1</\
 zaehler>/<nenner>6</nenner></span></td><td class=\"pad_r r fett u_avg\">-48\
 .16 €</td><td></td></tr><tr class=\"odd\" nick=\"Kylar\"><td class=\"pad_l\
-\">22.</td><td class=\"l\">Kylar</td><td class=\"fett\">4576</td><td class=\
-\"c\">3.39</td><td>1036</td><td><span>532</span></td><td>51.35%</td><td>312\
-</td><td>120</td><td><span>100</span></td><td>8.6015</td><td>-</td><td><spa\
+\">22.</td><td class=\"l\">Kylar</td><td class=\"fett\">4592</td><td class=\
+\"c\">3.40</td><td>1041</td><td><span>534</span></td><td>51.30%</td><td>314\
+</td><td>120</td><td><span>100</span></td><td>8.5993</td><td>-</td><td><spa\
 n>7<zaehler>3</zaehler>/<nenner>4</nenner></span></td><td class=\"pad_r r f\
 ett u_avg\">-25.75 €</td><td></td></tr><tr class=\"even\" nick=\"LeBleu\"><\
 td class=\"pad_l\">23.</td><td class=\"l\">LeBleu</td><td class=\"fett\">44\
-15</td><td class=\"c\">3.39</td><td>1036</td><td><span>515</span></td><td>4\
-9.71%</td><td>310</td><td>115</td><td><span>90</span></td><td>8.5728</td><t\
+40</td><td class=\"c\">3.40</td><td>1041</td><td><span>518</span></td><td>4\
+9.76%</td><td>312</td><td>116</td><td><span>90</span></td><td>8.5714</td><t\
 d>-</td><td><span>10</span></td><td class=\"pad_r r fett u_avg\">-47.00 €</\
 td><td></td></tr><tr class=\"odd\" nick=\"balboa\"><td class=\"pad_l\">24.<\
 /td><td class=\"l inaktiv\">balboa</td><td class=\"fett\">3672</td><td clas\
